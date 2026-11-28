@@ -5,3 +5,5 @@
 #preview.live #video{display:block}
 #preview.live #screen{position:relative;background:transparent}
 
+
+.assist{border:1px solid #436378;border-radius:12px;background:#132b39;padding:12px;margin-top:9px}.assist .eyebrow{margin-bottom:6px}.guidegrid{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin:8px 0;padding:8px;border:1px dashed #557184;border-radius:8px}.marker{font-size:11px;border-left:5px solid;padding-left:6px}.ma{border-color:#ef4444}.mb{border-color:#3b82f6}.mc{border-color:#facc15}.md{border-color:#e879f9}#guideStep{font-size:15px;font-weight:700;color:#f8d86d}#loupe{display:block;margin:8px auto;width:110px;height:110px;border:1px solid #92a8bc;border-radius:8px}#guideInfo{min-height:24px}.assist input{background:#101c28}#preview{scroll-margin-top:12px}
